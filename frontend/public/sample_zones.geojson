@@ -1,0 +1,2305 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.26509999999999,
+              28.528799999999997
+            ],
+            [
+              77.2791,
+              28.528799999999997
+            ],
+            [
+              77.2791,
+              28.5428
+            ],
+            [
+              77.26509999999999,
+              28.5428
+            ],
+            [
+              77.26509999999999,
+              28.528799999999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 1,
+        "name": "Okhla Industrial Area Ph-III",
+        "osi_score": 0.7945,
+        "stress_level": "high",
+        "ndvi": 0.135,
+        "lst": 0.76,
+        "pm25": 0.78,
+        "no2": 0.75,
+        "pop_density": 12800.0,
+        "green_cover": 5.5,
+        "built_up_area": 80.0,
+        "distance_to_park": 3.0,
+        "lat": 28.5358,
+        "lng": 77.2721
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1232,
+              28.6225
+            ],
+            [
+              77.1372,
+              28.6225
+            ],
+            [
+              77.1372,
+              28.6365
+            ],
+            [
+              77.1232,
+              28.6365
+            ],
+            [
+              77.1232,
+              28.6225
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 2,
+        "name": "Mayapuri Industrial Area",
+        "osi_score": 0.8175,
+        "stress_level": "critical",
+        "ndvi": 0.15,
+        "lst": 0.8,
+        "pm25": 0.81,
+        "no2": 0.8,
+        "pop_density": 13600.0,
+        "green_cover": 7.0,
+        "built_up_area": 82.0,
+        "distance_to_park": 3.5,
+        "lat": 28.6295,
+        "lng": 77.1302
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1588,
+              28.6906
+            ],
+            [
+              77.17280000000001,
+              28.6906
+            ],
+            [
+              77.17280000000001,
+              28.704600000000003
+            ],
+            [
+              77.1588,
+              28.704600000000003
+            ],
+            [
+              77.1588,
+              28.6906
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 3,
+        "name": "Wazirpur Industrial Area",
+        "osi_score": 0.8405,
+        "stress_level": "critical",
+        "ndvi": 0.165,
+        "lst": 0.84,
+        "pm25": 0.84,
+        "no2": 0.85,
+        "pop_density": 14400.0,
+        "green_cover": 8.5,
+        "built_up_area": 84.0,
+        "distance_to_park": 4.0,
+        "lat": 28.6976,
+        "lng": 77.1658
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1318,
+              28.6119
+            ],
+            [
+              77.14580000000001,
+              28.6119
+            ],
+            [
+              77.14580000000001,
+              28.6259
+            ],
+            [
+              77.1318,
+              28.6259
+            ],
+            [
+              77.1318,
+              28.6119
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 4,
+        "name": "Naraina Industrial Area",
+        "osi_score": 0.8235,
+        "stress_level": "critical",
+        "ndvi": 0.18,
+        "lst": 0.88,
+        "pm25": 0.87,
+        "no2": 0.7,
+        "pop_density": 15200.0,
+        "green_cover": 10.0,
+        "built_up_area": 86.0,
+        "distance_to_park": 2.5,
+        "lat": 28.6189,
+        "lng": 77.1388
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1402,
+              28.6405
+            ],
+            [
+              77.1542,
+              28.6405
+            ],
+            [
+              77.1542,
+              28.654500000000002
+            ],
+            [
+              77.1402,
+              28.654500000000002
+            ],
+            [
+              77.1402,
+              28.6405
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 5,
+        "name": "Kirti Nagar Industrial Block",
+        "osi_score": 0.7965,
+        "stress_level": "high",
+        "ndvi": 0.195,
+        "lst": 0.72,
+        "pm25": 0.9,
+        "no2": 0.75,
+        "pop_density": 16000.0,
+        "green_cover": 4.0,
+        "built_up_area": 88.0,
+        "distance_to_park": 3.0,
+        "lat": 28.6475,
+        "lng": 77.1472
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.0355,
+              28.7911
+            ],
+            [
+              77.04950000000001,
+              28.7911
+            ],
+            [
+              77.04950000000001,
+              28.805100000000003
+            ],
+            [
+              77.0355,
+              28.805100000000003
+            ],
+            [
+              77.0355,
+              28.7911
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 6,
+        "name": "Bawana Industrial Zone",
+        "osi_score": 0.7745,
+        "stress_level": "high",
+        "ndvi": 0.21,
+        "lst": 0.76,
+        "pm25": 0.75,
+        "no2": 0.8,
+        "pop_density": 16800.0,
+        "green_cover": 5.5,
+        "built_up_area": 90.0,
+        "distance_to_park": 3.5,
+        "lat": 28.7981,
+        "lng": 77.0425
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.08749999999999,
+              28.8402
+            ],
+            [
+              77.1015,
+              28.8402
+            ],
+            [
+              77.1015,
+              28.854200000000002
+            ],
+            [
+              77.08749999999999,
+              28.854200000000002
+            ],
+            [
+              77.08749999999999,
+              28.8402
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 7,
+        "name": "Narela Industrial Estate",
+        "osi_score": 0.829,
+        "stress_level": "critical",
+        "ndvi": 0.12,
+        "lst": 0.8,
+        "pm25": 0.78,
+        "no2": 0.85,
+        "pop_density": 17600.0,
+        "green_cover": 7.0,
+        "built_up_area": 78.0,
+        "distance_to_park": 4.0,
+        "lat": 28.8472,
+        "lng": 77.0945
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.29549999999999,
+              28.6221
+            ],
+            [
+              77.3095,
+              28.6221
+            ],
+            [
+              77.3095,
+              28.636100000000003
+            ],
+            [
+              77.29549999999999,
+              28.636100000000003
+            ],
+            [
+              77.29549999999999,
+              28.6221
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 8,
+        "name": "Patparganj Industrial Area",
+        "osi_score": 0.812,
+        "stress_level": "critical",
+        "ndvi": 0.135,
+        "lst": 0.84,
+        "pm25": 0.81,
+        "no2": 0.7,
+        "pop_density": 18400.0,
+        "green_cover": 8.5,
+        "built_up_area": 80.0,
+        "distance_to_park": 2.5,
+        "lat": 28.6291,
+        "lng": 77.3025
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.154,
+              28.721899999999998
+            ],
+            [
+              77.168,
+              28.721899999999998
+            ],
+            [
+              77.168,
+              28.7359
+            ],
+            [
+              77.154,
+              28.7359
+            ],
+            [
+              77.154,
+              28.721899999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 9,
+        "name": "Jahangirpuri Industrial Sector",
+        "osi_score": 0.835,
+        "stress_level": "critical",
+        "ndvi": 0.15,
+        "lst": 0.88,
+        "pm25": 0.84,
+        "no2": 0.75,
+        "pop_density": 12000.0,
+        "green_cover": 10.0,
+        "built_up_area": 82.0,
+        "distance_to_park": 3.0,
+        "lat": 28.7289,
+        "lng": 77.161
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.17819999999999,
+              28.6531
+            ],
+            [
+              77.1922,
+              28.6531
+            ],
+            [
+              77.1922,
+              28.6671
+            ],
+            [
+              77.17819999999999,
+              28.6671
+            ],
+            [
+              77.17819999999999,
+              28.6531
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 10,
+        "name": "Anand Parbat Industrial Area",
+        "osi_score": 0.808,
+        "stress_level": "critical",
+        "ndvi": 0.165,
+        "lst": 0.72,
+        "pm25": 0.87,
+        "no2": 0.8,
+        "pop_density": 12800.0,
+        "green_cover": 4.0,
+        "built_up_area": 84.0,
+        "distance_to_park": 3.5,
+        "lat": 28.6601,
+        "lng": 77.1852
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.2128,
+              28.586299999999998
+            ],
+            [
+              77.22680000000001,
+              28.586299999999998
+            ],
+            [
+              77.22680000000001,
+              28.6003
+            ],
+            [
+              77.2128,
+              28.6003
+            ],
+            [
+              77.2128,
+              28.586299999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 11,
+        "name": "Lodhi Gardens",
+        "osi_score": 0.1745,
+        "stress_level": "low",
+        "ndvi": 0.905,
+        "lst": 0.24,
+        "pm25": 0.2,
+        "no2": 0.18,
+        "pop_density": 700.0,
+        "green_cover": 78.5,
+        "built_up_area": 13.5,
+        "distance_to_park": 0.04,
+        "lat": 28.5933,
+        "lng": 77.2198
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.18799999999999,
+              28.5842
+            ],
+            [
+              77.202,
+              28.5842
+            ],
+            [
+              77.202,
+              28.598200000000002
+            ],
+            [
+              77.18799999999999,
+              28.598200000000002
+            ],
+            [
+              77.18799999999999,
+              28.5842
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 12,
+        "name": "Nehru Park Chanakyapuri",
+        "osi_score": 0.1825,
+        "stress_level": "low",
+        "ndvi": 0.78,
+        "lst": 0.15,
+        "pm25": 0.22,
+        "no2": 0.12,
+        "pop_density": 800.0,
+        "green_cover": 82.0,
+        "built_up_area": 6.0,
+        "distance_to_park": 0.06,
+        "lat": 28.5912,
+        "lng": 77.195
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.16019999999999,
+              28.522199999999998
+            ],
+            [
+              77.1742,
+              28.522199999999998
+            ],
+            [
+              77.1742,
+              28.5362
+            ],
+            [
+              77.16019999999999,
+              28.5362
+            ],
+            [
+              77.16019999999999,
+              28.522199999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 13,
+        "name": "Sanjay Van Forest",
+        "osi_score": 0.1915,
+        "stress_level": "low",
+        "ndvi": 0.805,
+        "lst": 0.18,
+        "pm25": 0.24,
+        "no2": 0.14,
+        "pop_density": 900.0,
+        "green_cover": 85.5,
+        "built_up_area": 7.5,
+        "distance_to_park": 0.08,
+        "lat": 28.5292,
+        "lng": 77.1672
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.192,
+              28.607799999999997
+            ],
+            [
+              77.206,
+              28.607799999999997
+            ],
+            [
+              77.206,
+              28.6218
+            ],
+            [
+              77.192,
+              28.6218
+            ],
+            [
+              77.192,
+              28.607799999999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 14,
+        "name": "Amrit Udyan (Mughal Gardens)",
+        "osi_score": 0.2005,
+        "stress_level": "low",
+        "ndvi": 0.83,
+        "lst": 0.21,
+        "pm25": 0.26,
+        "no2": 0.16,
+        "pop_density": 1000.0,
+        "green_cover": 89.0,
+        "built_up_area": 9.0,
+        "distance_to_park": 0.1,
+        "lat": 28.6148,
+        "lng": 77.199
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.223,
+              28.517999999999997
+            ],
+            [
+              77.23700000000001,
+              28.517999999999997
+            ],
+            [
+              77.23700000000001,
+              28.532
+            ],
+            [
+              77.223,
+              28.532
+            ],
+            [
+              77.223,
+              28.517999999999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 15,
+        "name": "Jahanpanah City Forest",
+        "osi_score": 0.1845,
+        "stress_level": "low",
+        "ndvi": 0.855,
+        "lst": 0.24,
+        "pm25": 0.18,
+        "no2": 0.18,
+        "pop_density": 1100.0,
+        "green_cover": 75.0,
+        "built_up_area": 10.5,
+        "distance_to_park": 0.02,
+        "lat": 28.525,
+        "lng": 77.23
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1875,
+              28.5525
+            ],
+            [
+              77.20150000000001,
+              28.5525
+            ],
+            [
+              77.20150000000001,
+              28.5665
+            ],
+            [
+              77.1875,
+              28.5665
+            ],
+            [
+              77.1875,
+              28.5525
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 16,
+        "name": "Deer Park Safdarjung",
+        "osi_score": 0.1475,
+        "stress_level": "low",
+        "ndvi": 0.88,
+        "lst": 0.15,
+        "pm25": 0.2,
+        "no2": 0.12,
+        "pop_density": 400.0,
+        "green_cover": 78.5,
+        "built_up_area": 12.0,
+        "distance_to_park": 0.04,
+        "lat": 28.5595,
+        "lng": 77.1945
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21069999999999,
+              28.6234
+            ],
+            [
+              77.2247,
+              28.6234
+            ],
+            [
+              77.2247,
+              28.637400000000003
+            ],
+            [
+              77.21069999999999,
+              28.637400000000003
+            ],
+            [
+              77.21069999999999,
+              28.6234
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 17,
+        "name": "Central Park Connaught Place",
+        "osi_score": 0.1565,
+        "stress_level": "low",
+        "ndvi": 0.905,
+        "lst": 0.18,
+        "pm25": 0.22,
+        "no2": 0.14,
+        "pop_density": 500.0,
+        "green_cover": 82.0,
+        "built_up_area": 13.5,
+        "distance_to_park": 0.06,
+        "lat": 28.6304,
+        "lng": 77.2177
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.15599999999999,
+              28.605999999999998
+            ],
+            [
+              77.17,
+              28.605999999999998
+            ],
+            [
+              77.17,
+              28.62
+            ],
+            [
+              77.15599999999999,
+              28.62
+            ],
+            [
+              77.15599999999999,
+              28.605999999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 18,
+        "name": "Buddha Jayanti Park",
+        "osi_score": 0.2105,
+        "stress_level": "low",
+        "ndvi": 0.78,
+        "lst": 0.21,
+        "pm25": 0.24,
+        "no2": 0.16,
+        "pop_density": 600.0,
+        "green_cover": 85.5,
+        "built_up_area": 6.0,
+        "distance_to_park": 0.08,
+        "lat": 28.613,
+        "lng": 77.163
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.22019999999999,
+              28.7324
+            ],
+            [
+              77.2342,
+              28.7324
+            ],
+            [
+              77.2342,
+              28.7464
+            ],
+            [
+              77.22019999999999,
+              28.7464
+            ],
+            [
+              77.22019999999999,
+              28.7324
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 19,
+        "name": "Yamuna Biodiversity Park",
+        "osi_score": 0.2195,
+        "stress_level": "low",
+        "ndvi": 0.805,
+        "lst": 0.24,
+        "pm25": 0.26,
+        "no2": 0.18,
+        "pop_density": 700.0,
+        "green_cover": 89.0,
+        "built_up_area": 7.5,
+        "distance_to_park": 0.1,
+        "lat": 28.7394,
+        "lng": 77.2272
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.2145,
+              28.545099999999998
+            ],
+            [
+              77.22850000000001,
+              28.545099999999998
+            ],
+            [
+              77.22850000000001,
+              28.5591
+            ],
+            [
+              77.2145,
+              28.5591
+            ],
+            [
+              77.2145,
+              28.545099999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 20,
+        "name": "Siri Fort Forest & Park",
+        "osi_score": 0.1575,
+        "stress_level": "low",
+        "ndvi": 0.83,
+        "lst": 0.15,
+        "pm25": 0.18,
+        "no2": 0.12,
+        "pop_density": 800.0,
+        "green_cover": 75.0,
+        "built_up_area": 9.0,
+        "distance_to_park": 0.02,
+        "lat": 28.5521,
+        "lng": 77.2215
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.0653,
+              28.585099999999997
+            ],
+            [
+              77.0793,
+              28.585099999999997
+            ],
+            [
+              77.0793,
+              28.5991
+            ],
+            [
+              77.0653,
+              28.5991
+            ],
+            [
+              77.0653,
+              28.585099999999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 21,
+        "name": "Dwarka Sector 6",
+        "osi_score": 0.4898,
+        "stress_level": "moderate",
+        "ndvi": 0.44,
+        "lst": 0.42,
+        "pm25": 0.555,
+        "no2": 0.39,
+        "pop_density": 11000.0,
+        "green_cover": 32.0,
+        "built_up_area": 57.5,
+        "distance_to_park": 0.6,
+        "lat": 28.5921,
+        "lng": 77.0723
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.11619999999999,
+              28.708399999999997
+            ],
+            [
+              77.1302,
+              28.708399999999997
+            ],
+            [
+              77.1302,
+              28.7224
+            ],
+            [
+              77.11619999999999,
+              28.7224
+            ],
+            [
+              77.11619999999999,
+              28.708399999999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 22,
+        "name": "Rohini Sector 9",
+        "osi_score": 0.5068,
+        "stress_level": "moderate",
+        "ndvi": 0.46,
+        "lst": 0.445,
+        "pm25": 0.59,
+        "no2": 0.43,
+        "pop_density": 11500.0,
+        "green_cover": 34.0,
+        "built_up_area": 60.0,
+        "distance_to_park": 0.75,
+        "lat": 28.7154,
+        "lng": 77.1232
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.2019,
+              28.5152
+            ],
+            [
+              77.2159,
+              28.5152
+            ],
+            [
+              77.2159,
+              28.529200000000003
+            ],
+            [
+              77.2019,
+              28.529200000000003
+            ],
+            [
+              77.2019,
+              28.5152
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 23,
+        "name": "Saket Resident Zone",
+        "osi_score": 0.5237,
+        "stress_level": "moderate",
+        "ndvi": 0.48,
+        "lst": 0.47,
+        "pm25": 0.625,
+        "no2": 0.47,
+        "pop_density": 12000.0,
+        "green_cover": 36.0,
+        "built_up_area": 62.5,
+        "distance_to_park": 0.8999999999999999,
+        "lat": 28.5222,
+        "lng": 77.2089
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.13919999999999,
+              28.531499999999998
+            ],
+            [
+              77.1532,
+              28.531499999999998
+            ],
+            [
+              77.1532,
+              28.5455
+            ],
+            [
+              77.13919999999999,
+              28.5455
+            ],
+            [
+              77.13919999999999,
+              28.531499999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 24,
+        "name": "Vasant Kunj Sector C",
+        "osi_score": 0.4882,
+        "stress_level": "moderate",
+        "ndvi": 0.5,
+        "lst": 0.495,
+        "pm25": 0.45,
+        "no2": 0.51,
+        "pop_density": 6500.0,
+        "green_cover": 22.0,
+        "built_up_area": 65.0,
+        "distance_to_park": 1.0499999999999998,
+        "lat": 28.5385,
+        "lng": 77.1462
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.2126,
+              28.560799999999997
+            ],
+            [
+              77.2266,
+              28.560799999999997
+            ],
+            [
+              77.2266,
+              28.5748
+            ],
+            [
+              77.2126,
+              28.5748
+            ],
+            [
+              77.2126,
+              28.560799999999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 25,
+        "name": "South Extension Part II",
+        "osi_score": 0.4652,
+        "stress_level": "moderate",
+        "ndvi": 0.52,
+        "lst": 0.52,
+        "pm25": 0.485,
+        "no2": 0.35,
+        "pop_density": 7000.0,
+        "green_cover": 24.0,
+        "built_up_area": 67.5,
+        "distance_to_park": 1.2,
+        "lat": 28.5678,
+        "lng": 77.2196
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.22749999999999,
+              28.5449
+            ],
+            [
+              77.2415,
+              28.5449
+            ],
+            [
+              77.2415,
+              28.5589
+            ],
+            [
+              77.22749999999999,
+              28.5589
+            ],
+            [
+              77.22749999999999,
+              28.5449
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 26,
+        "name": "Greater Kailash I",
+        "osi_score": 0.4823,
+        "stress_level": "moderate",
+        "ndvi": 0.54,
+        "lst": 0.545,
+        "pm25": 0.52,
+        "no2": 0.39,
+        "pop_density": 7500.0,
+        "green_cover": 26.0,
+        "built_up_area": 70.0,
+        "distance_to_park": 1.35,
+        "lat": 28.5519,
+        "lng": 77.2345
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.07799999999999,
+              28.613999999999997
+            ],
+            [
+              77.092,
+              28.613999999999997
+            ],
+            [
+              77.092,
+              28.628
+            ],
+            [
+              77.07799999999999,
+              28.628
+            ],
+            [
+              77.07799999999999,
+              28.613999999999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 27,
+        "name": "Janakpuri C Block",
+        "osi_score": 0.5533,
+        "stress_level": "moderate",
+        "ndvi": 0.38,
+        "lst": 0.57,
+        "pm25": 0.555,
+        "no2": 0.43,
+        "pop_density": 8000.0,
+        "green_cover": 28.0,
+        "built_up_area": 72.5,
+        "distance_to_park": 1.5,
+        "lat": 28.621,
+        "lng": 77.085
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.128,
+              28.692
+            ],
+            [
+              77.14200000000001,
+              28.692
+            ],
+            [
+              77.14200000000001,
+              28.706000000000003
+            ],
+            [
+              77.128,
+              28.706000000000003
+            ],
+            [
+              77.128,
+              28.692
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 28,
+        "name": "Pitampura Enclave",
+        "osi_score": 0.5265,
+        "stress_level": "moderate",
+        "ndvi": 0.4,
+        "lst": 0.42,
+        "pm25": 0.59,
+        "no2": 0.47,
+        "pop_density": 8500.0,
+        "green_cover": 30.0,
+        "built_up_area": 75.0,
+        "distance_to_park": 0.6,
+        "lat": 28.699,
+        "lng": 77.135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.18249999999999,
+              28.6405
+            ],
+            [
+              77.1965,
+              28.6405
+            ],
+            [
+              77.1965,
+              28.654500000000002
+            ],
+            [
+              77.18249999999999,
+              28.654500000000002
+            ],
+            [
+              77.18249999999999,
+              28.6405
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 29,
+        "name": "Karol Bagh Residential",
+        "osi_score": 0.5435,
+        "stress_level": "moderate",
+        "ndvi": 0.42,
+        "lst": 0.445,
+        "pm25": 0.625,
+        "no2": 0.51,
+        "pop_density": 9000.0,
+        "green_cover": 32.0,
+        "built_up_area": 77.5,
+        "distance_to_park": 0.75,
+        "lat": 28.6475,
+        "lng": 77.1895
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.2355,
+              28.5625
+            ],
+            [
+              77.24950000000001,
+              28.5625
+            ],
+            [
+              77.24950000000001,
+              28.576500000000003
+            ],
+            [
+              77.2355,
+              28.576500000000003
+            ],
+            [
+              77.2355,
+              28.5625
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 30,
+        "name": "Lajpat Nagar III",
+        "osi_score": 0.468,
+        "stress_level": "moderate",
+        "ndvi": 0.44,
+        "lst": 0.47,
+        "pm25": 0.45,
+        "no2": 0.35,
+        "pop_density": 9500.0,
+        "green_cover": 34.0,
+        "built_up_area": 55.0,
+        "distance_to_park": 0.8999999999999999,
+        "lat": 28.5695,
+        "lng": 77.2425
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21799999999999,
+              28.5655
+            ],
+            [
+              77.232,
+              28.5655
+            ],
+            [
+              77.232,
+              28.579500000000003
+            ],
+            [
+              77.21799999999999,
+              28.579500000000003
+            ],
+            [
+              77.21799999999999,
+              28.5655
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 31,
+        "name": "Defence Colony",
+        "osi_score": 0.485,
+        "stress_level": "moderate",
+        "ndvi": 0.46,
+        "lst": 0.495,
+        "pm25": 0.485,
+        "no2": 0.39,
+        "pop_density": 10000.0,
+        "green_cover": 36.0,
+        "built_up_area": 57.5,
+        "distance_to_park": 1.0499999999999998,
+        "lat": 28.5725,
+        "lng": 77.225
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.192,
+              28.555
+            ],
+            [
+              77.206,
+              28.555
+            ],
+            [
+              77.206,
+              28.569000000000003
+            ],
+            [
+              77.192,
+              28.569000000000003
+            ],
+            [
+              77.192,
+              28.555
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 32,
+        "name": "Safdarjung Enclave",
+        "osi_score": 0.502,
+        "stress_level": "moderate",
+        "ndvi": 0.48,
+        "lst": 0.52,
+        "pm25": 0.52,
+        "no2": 0.43,
+        "pop_density": 10500.0,
+        "green_cover": 22.0,
+        "built_up_area": 60.0,
+        "distance_to_park": 1.2,
+        "lat": 28.562,
+        "lng": 77.199
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.16499999999999,
+              28.5629
+            ],
+            [
+              77.179,
+              28.5629
+            ],
+            [
+              77.179,
+              28.576900000000002
+            ],
+            [
+              77.16499999999999,
+              28.576900000000002
+            ],
+            [
+              77.16499999999999,
+              28.5629
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 33,
+        "name": "RK Puram Sector 4",
+        "osi_score": 0.519,
+        "stress_level": "moderate",
+        "ndvi": 0.5,
+        "lst": 0.545,
+        "pm25": 0.555,
+        "no2": 0.47,
+        "pop_density": 11000.0,
+        "green_cover": 24.0,
+        "built_up_area": 62.5,
+        "distance_to_park": 1.35,
+        "lat": 28.5699,
+        "lng": 77.172
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.199,
+              28.552
+            ],
+            [
+              77.21300000000001,
+              28.552
+            ],
+            [
+              77.21300000000001,
+              28.566000000000003
+            ],
+            [
+              77.199,
+              28.566000000000003
+            ],
+            [
+              77.199,
+              28.552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 34,
+        "name": "Green Park Colony",
+        "osi_score": 0.536,
+        "stress_level": "moderate",
+        "ndvi": 0.52,
+        "lst": 0.57,
+        "pm25": 0.59,
+        "no2": 0.51,
+        "pop_density": 11500.0,
+        "green_cover": 26.0,
+        "built_up_area": 65.0,
+        "distance_to_park": 1.5,
+        "lat": 28.559,
+        "lng": 77.206
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.148,
+              28.703999999999997
+            ],
+            [
+              77.162,
+              28.703999999999997
+            ],
+            [
+              77.162,
+              28.718
+            ],
+            [
+              77.148,
+              28.718
+            ],
+            [
+              77.148,
+              28.703999999999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 35,
+        "name": "Shalimar Bagh East",
+        "osi_score": 0.4693,
+        "stress_level": "moderate",
+        "ndvi": 0.54,
+        "lst": 0.42,
+        "pm25": 0.625,
+        "no2": 0.35,
+        "pop_density": 12000.0,
+        "green_cover": 28.0,
+        "built_up_area": 67.5,
+        "distance_to_park": 0.6,
+        "lat": 28.711,
+        "lng": 77.155
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.125,
+              28.66
+            ],
+            [
+              77.13900000000001,
+              28.66
+            ],
+            [
+              77.13900000000001,
+              28.674000000000003
+            ],
+            [
+              77.125,
+              28.674000000000003
+            ],
+            [
+              77.125,
+              28.66
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 36,
+        "name": "Punjabi Bagh West",
+        "osi_score": 0.4878,
+        "stress_level": "moderate",
+        "ndvi": 0.38,
+        "lst": 0.445,
+        "pm25": 0.45,
+        "no2": 0.39,
+        "pop_density": 6500.0,
+        "green_cover": 30.0,
+        "built_up_area": 70.0,
+        "distance_to_park": 0.75,
+        "lat": 28.667,
+        "lng": 77.132
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.091,
+              28.662
+            ],
+            [
+              77.105,
+              28.662
+            ],
+            [
+              77.105,
+              28.676000000000002
+            ],
+            [
+              77.091,
+              28.676000000000002
+            ],
+            [
+              77.091,
+              28.662
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 37,
+        "name": "Paschim Vihar",
+        "osi_score": 0.5047,
+        "stress_level": "moderate",
+        "ndvi": 0.4,
+        "lst": 0.47,
+        "pm25": 0.485,
+        "no2": 0.43,
+        "pop_density": 7000.0,
+        "green_cover": 32.0,
+        "built_up_area": 72.5,
+        "distance_to_park": 0.8999999999999999,
+        "lat": 28.669,
+        "lng": 77.098
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.065,
+              28.628999999999998
+            ],
+            [
+              77.07900000000001,
+              28.628999999999998
+            ],
+            [
+              77.07900000000001,
+              28.643
+            ],
+            [
+              77.065,
+              28.643
+            ],
+            [
+              77.065,
+              28.628999999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 38,
+        "name": "Vikaspuri Block H",
+        "osi_score": 0.5218,
+        "stress_level": "moderate",
+        "ndvi": 0.42,
+        "lst": 0.495,
+        "pm25": 0.52,
+        "no2": 0.47,
+        "pop_density": 7500.0,
+        "green_cover": 34.0,
+        "built_up_area": 75.0,
+        "distance_to_park": 1.0499999999999998,
+        "lat": 28.636,
+        "lng": 77.072
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.201,
+              28.529
+            ],
+            [
+              77.215,
+              28.529
+            ],
+            [
+              77.215,
+              28.543000000000003
+            ],
+            [
+              77.201,
+              28.543000000000003
+            ],
+            [
+              77.201,
+              28.529
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 39,
+        "name": "Malviya Nagar",
+        "osi_score": 0.5388,
+        "stress_level": "moderate",
+        "ndvi": 0.44,
+        "lst": 0.52,
+        "pm25": 0.555,
+        "no2": 0.51,
+        "pop_density": 8000.0,
+        "green_cover": 36.0,
+        "built_up_area": 77.5,
+        "distance_to_park": 1.2,
+        "lat": 28.536,
+        "lng": 77.208
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.24449999999999,
+              28.5185
+            ],
+            [
+              77.2585,
+              28.5185
+            ],
+            [
+              77.2585,
+              28.532500000000002
+            ],
+            [
+              77.24449999999999,
+              28.532500000000002
+            ],
+            [
+              77.24449999999999,
+              28.5185
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 40,
+        "name": "Alaknanda Apartment Area",
+        "osi_score": 0.5158,
+        "stress_level": "moderate",
+        "ndvi": 0.46,
+        "lst": 0.545,
+        "pm25": 0.59,
+        "no2": 0.35,
+        "pop_density": 8500.0,
+        "green_cover": 22.0,
+        "built_up_area": 55.0,
+        "distance_to_park": 1.35,
+        "lat": 28.5255,
+        "lng": 77.2515
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21069999999999,
+              28.6234
+            ],
+            [
+              77.2247,
+              28.6234
+            ],
+            [
+              77.2247,
+              28.637400000000003
+            ],
+            [
+              77.21069999999999,
+              28.637400000000003
+            ],
+            [
+              77.21069999999999,
+              28.6234
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 41,
+        "name": "Connaught Place CBD",
+        "osi_score": 0.715,
+        "stress_level": "high",
+        "ndvi": 0.245,
+        "lst": 0.77,
+        "pm25": 0.64,
+        "no2": 0.68,
+        "pop_density": 15000.0,
+        "green_cover": 13.0,
+        "built_up_area": 73.5,
+        "distance_to_park": 1.5,
+        "lat": 28.6304,
+        "lng": 77.2177
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.24499999999999,
+              28.542199999999998
+            ],
+            [
+              77.259,
+              28.542199999999998
+            ],
+            [
+              77.259,
+              28.5562
+            ],
+            [
+              77.24499999999999,
+              28.5562
+            ],
+            [
+              77.24499999999999,
+              28.542199999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 42,
+        "name": "Nehru Place Business Hub",
+        "osi_score": 0.686,
+        "stress_level": "high",
+        "ndvi": 0.27,
+        "lst": 0.62,
+        "pm25": 0.68,
+        "no2": 0.71,
+        "pop_density": 9000.0,
+        "green_cover": 15.0,
+        "built_up_area": 75.0,
+        "distance_to_park": 1.7999999999999998,
+        "lat": 28.5492,
+        "lng": 77.252
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1715,
+              28.636799999999997
+            ],
+            [
+              77.1855,
+              28.636799999999997
+            ],
+            [
+              77.1855,
+              28.6508
+            ],
+            [
+              77.1715,
+              28.6508
+            ],
+            [
+              77.1715,
+              28.636799999999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 43,
+        "name": "Rajendra Place Complex",
+        "osi_score": 0.702,
+        "stress_level": "high",
+        "ndvi": 0.295,
+        "lst": 0.65,
+        "pm25": 0.72,
+        "no2": 0.74,
+        "pop_density": 10000.0,
+        "green_cover": 17.0,
+        "built_up_area": 76.5,
+        "distance_to_park": 2.0999999999999996,
+        "lat": 28.6438,
+        "lng": 77.1785
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.2708,
+              28.622799999999998
+            ],
+            [
+              77.2848,
+              28.622799999999998
+            ],
+            [
+              77.2848,
+              28.6368
+            ],
+            [
+              77.2708,
+              28.6368
+            ],
+            [
+              77.2708,
+              28.622799999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 44,
+        "name": "Laxmi Nagar District Center",
+        "osi_score": 0.678,
+        "stress_level": "high",
+        "ndvi": 0.32,
+        "lst": 0.68,
+        "pm25": 0.6,
+        "no2": 0.77,
+        "pop_density": 11000.0,
+        "green_cover": 11.0,
+        "built_up_area": 78.0,
+        "distance_to_park": 2.4,
+        "lat": 28.6298,
+        "lng": 77.2778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1826,
+              28.5614
+            ],
+            [
+              77.1966,
+              28.5614
+            ],
+            [
+              77.1966,
+              28.575400000000002
+            ],
+            [
+              77.1826,
+              28.575400000000002
+            ],
+            [
+              77.1826,
+              28.5614
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 45,
+        "name": "Bhikaji Cama Place",
+        "osi_score": 0.7015,
+        "stress_level": "high",
+        "ndvi": 0.22,
+        "lst": 0.71,
+        "pm25": 0.64,
+        "no2": 0.65,
+        "pop_density": 12000.0,
+        "green_cover": 13.0,
+        "built_up_area": 79.5,
+        "distance_to_park": 1.2,
+        "lat": 28.5684,
+        "lng": 77.1896
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.234,
+              28.619999999999997
+            ],
+            [
+              77.248,
+              28.619999999999997
+            ],
+            [
+              77.248,
+              28.634
+            ],
+            [
+              77.234,
+              28.634
+            ],
+            [
+              77.234,
+              28.619999999999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 46,
+        "name": "ITO Press & Office Area",
+        "osi_score": 0.7175,
+        "stress_level": "high",
+        "ndvi": 0.245,
+        "lst": 0.74,
+        "pm25": 0.68,
+        "no2": 0.68,
+        "pop_density": 13000.0,
+        "green_cover": 15.0,
+        "built_up_area": 81.0,
+        "distance_to_park": 1.5,
+        "lat": 28.627,
+        "lng": 77.241
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.22019999999999,
+              28.5932
+            ],
+            [
+              77.2342,
+              28.5932
+            ],
+            [
+              77.2342,
+              28.607200000000002
+            ],
+            [
+              77.22019999999999,
+              28.607200000000002
+            ],
+            [
+              77.22019999999999,
+              28.5932
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 47,
+        "name": "Khan Market Commercial",
+        "osi_score": 0.7335,
+        "stress_level": "high",
+        "ndvi": 0.27,
+        "lst": 0.77,
+        "pm25": 0.72,
+        "no2": 0.71,
+        "pop_density": 14000.0,
+        "green_cover": 17.0,
+        "built_up_area": 82.5,
+        "distance_to_park": 1.7999999999999998,
+        "lat": 28.6002,
+        "lng": 77.2272
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.223,
+              28.648999999999997
+            ],
+            [
+              77.23700000000001,
+              28.648999999999997
+            ],
+            [
+              77.23700000000001,
+              28.663
+            ],
+            [
+              77.223,
+              28.663
+            ],
+            [
+              77.223,
+              28.648999999999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 48,
+        "name": "Chandni Chowk Retail Market",
+        "osi_score": 0.6645,
+        "stress_level": "high",
+        "ndvi": 0.295,
+        "lst": 0.62,
+        "pm25": 0.6,
+        "no2": 0.74,
+        "pop_density": 15000.0,
+        "green_cover": 11.0,
+        "built_up_area": 72.0,
+        "distance_to_park": 2.0999999999999996,
+        "lat": 28.656,
+        "lng": 77.23
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.208,
+              28.654999999999998
+            ],
+            [
+              77.22200000000001,
+              28.654999999999998
+            ],
+            [
+              77.22200000000001,
+              28.669
+            ],
+            [
+              77.208,
+              28.669
+            ],
+            [
+              77.208,
+              28.654999999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 49,
+        "name": "Sadar Bazar Wholesale Center",
+        "osi_score": 0.6805,
+        "stress_level": "high",
+        "ndvi": 0.32,
+        "lst": 0.65,
+        "pm25": 0.64,
+        "no2": 0.77,
+        "pop_density": 9000.0,
+        "green_cover": 13.0,
+        "built_up_area": 73.5,
+        "distance_to_park": 2.4,
+        "lat": 28.662,
+        "lng": 77.215
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.22149999999999,
+              28.6605
+            ],
+            [
+              77.2355,
+              28.6605
+            ],
+            [
+              77.2355,
+              28.674500000000002
+            ],
+            [
+              77.22149999999999,
+              28.674500000000002
+            ],
+            [
+              77.22149999999999,
+              28.6605
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": 50,
+        "name": "Kashmiri Gate Transport Hub",
+        "osi_score": 0.704,
+        "stress_level": "high",
+        "ndvi": 0.22,
+        "lst": 0.68,
+        "pm25": 0.68,
+        "no2": 0.65,
+        "pop_density": 10000.0,
+        "green_cover": 15.0,
+        "built_up_area": 75.0,
+        "distance_to_park": 1.2,
+        "lat": 28.6675,
+        "lng": 77.2285
+      }
+    }
+  ]
+}
