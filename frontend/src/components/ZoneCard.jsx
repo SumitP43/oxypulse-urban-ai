@@ -2,6 +2,7 @@ import React from "react";
 import PropTypes from "prop-types";
 import { Leaf, Thermometer, Wind, ShieldAlert, Cpu } from "lucide-react";
 import { classifyOSI } from "../utils/osiClassifier";
+import { getMitigationRecommendations } from "../utils/mitigationEngine";
 import {
   formatPercent,
   formatTemperature,
@@ -139,10 +140,57 @@ export const ZoneCard = ({ zone, onPredictSimilar }) => {
         </div>
       </div>
 
+      {/* AI Mitigation Strategy Section */}
+      <div className="border-t border-[#1f2937] pt-3 mb-4">
+        <h4 className="text-[10px] font-bold font-display uppercase tracking-widest text-gray-400 mb-2.5">
+          AI Mitigation Interventions
+        </h4>
+        <div className="space-y-2">
+          {getMitigationRecommendations(zone).map((rec) => {
+            const IconComponent = {
+              leaf: Leaf,
+              thermometer: Thermometer,
+              wind: Wind,
+              shieldAlert: ShieldAlert,
+            }[rec.icon] || Leaf;
+
+            return (
+              <div
+                key={rec.id}
+                className="bg-[#0a0f1e]/40 border border-[#1f2937]/50 rounded-lg p-2.5 flex flex-col space-y-2 hover:border-emerald-500/20 transition-all duration-300"
+              >
+                <div className="flex items-start space-x-2">
+                  <IconComponent className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                  <div className="space-y-0.5">
+                    <h5 className="text-[11px] font-bold text-white leading-tight">
+                      {rec.title}
+                    </h5>
+                    <p className="text-[9px] text-gray-400 leading-normal">
+                      {rec.description}
+                    </p>
+                  </div>
+                </div>
+                <div className="flex items-center justify-between pt-1.5 border-t border-[#1f2937]/20 text-[9px]">
+                  <span className="text-emerald-400 font-mono font-medium">
+                    {rec.impactText}
+                  </span>
+                  <button
+                    onClick={() => onPredictSimilar(rec.simulatedFeatures)}
+                    className="px-2 py-0.5 bg-emerald-500/10 hover:bg-emerald-500 hover:text-slate-950 text-emerald-400 rounded text-[9px] font-bold uppercase transition-all duration-200"
+                  >
+                    {rec.actionLabel}
+                  </button>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
       {/* Actions */}
       <button
         onClick={() => onPredictSimilar(zone)}
-        className="w-full flex items-center justify-center space-x-2 bg-emerald-500 hover:bg-emerald-600 active:scale-[0.98] text-slate-950 text-xs font-bold py-2 px-3 rounded-lg transition-all duration-200"
+        className="w-full flex items-center justify-center space-x-2 bg-[#0a0f1e] hover:bg-[#1f2937] border border-[#1f2937] active:scale-[0.98] text-gray-300 hover:text-white text-xs font-bold py-2 px-3 rounded-lg transition-all duration-200"
       >
         <Cpu className="w-4 h-4" />
         <span>Predict Similar Zone</span>
